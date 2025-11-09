@@ -1,66 +1,89 @@
 * {
- margin: 0;
- padding: 0;
- box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-html,body {
- width: 100%;
- height: 100%;
 
+html, body {
+    width: 100%;
+    height: 100%;
+}
 
+.main {
+    background-color: rgb(237, 232, 232);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
 }
-.main{
-     background-color: rgb(237, 232, 232);
- display: flex;
- align-items: center;
- justify-content: center;
- width: 100%;
- height: 100%;
- flex-direction: column;
+
+#display {
+    width: 212px;
+    height: 60px;
+    background-color: black;
+    color: white;
+    font-size: 2rem;
+    font-family: monospace;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 0; 
+    overflow-x: auto;
 }
-#table{
+
+hr {
+    width: 100%;
+    height: 0; 
+    margin: 0; 
+    border: none; 
+}
+
+#table {
     color: white;
     background-color: black;
     padding: 2px;
-   
-    
- 
+    border-radius: 10px;
 }
-hr{
+
+hr {
     width: 100%;
-    height: 30px;
+    height: 10px;
 }
-#C{
+
+#C {
     height: 50px;
     width: 50px;
     color: red;
     font-weight: bold;
-     font-family: sans-serif;
-    
+    font-family: sans-serif;
     text-align: center;
-     background-color: rgb(35, 35, 35);
+    background-color: rgb(35, 35, 35);
     border-radius: 50%;
 }
-.green{
+
+.green {
     height: 50px;
     width: 50px;
     color: rgb(11, 236, 11);
-   font-family: sans-serif;
+    font-family: sans-serif;
     font-weight: bold;
-    
     text-align: center;
     background-color: rgb(35, 35, 35);
-      border-radius: 50%;
+    border-radius: 50%;
 }
-.num{
+
+.num {
     height: 50px;
     width: 50px;
     text-align: center;
-     border-radius: 50%;
-   font-family: sans-serif;
+    border-radius: 50%;
+    font-family: sans-serif;
     font-weight: bold;
     background-color: rgb(35, 35, 35);
 }
-#equal{
-     color: rgb(11, 236, 11);
+
+#equal {
+    color: rgb(11, 236, 11);
 }
