@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <form action="/" method="post" id="applicationForm">
+        <h2 class="title">Job Application Form</h2>
+
+        <fieldset>
+            <legend class="sub-title">Personal Details :</legend>
+            <div>
+                <label for="fname">First Name : </label>
+                <input type="text" id="fname" name="fname" placeholder="first name">
+            </div>
+            <div>
+                <label for="lname">Last Name : </label>
+                <input type="text" id="lname" name="lname" placeholder="last name">
+            </div>
+            <div>
+                <label for="dob">Date of Birth : </label>
+                <input type="date" id="dob" name="dob" max="2025-09-26">
+            </div>
+            <div>
+                <span>Gender : </span>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+            <div>
+                <label>Marital Status : </label>
+                <label><input type="radio" name="marital" value="married"> Married</label>
+                <label><input type="radio" name="marital" value="unmarried"> Unmarried</label>
+            </div>
+            <div>
+                <label for="nationality">Nationality : </label>
+                <input type="text" id="nationality" name="nationality" placeholder="Indian">
+            </div>
+            <div>
+                <label for="aadhar">Aadhar No : </label>
+                <input type="text" id="aadhar" name="aadhar" maxlength="12" placeholder="12 digit number">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="sub-title">Contact Details :</legend>
+            <div>
+                <label for="mobile">Mobile No : </label>
+                <input type="text" id="mobile" name="mobile" placeholder="e.g. 9876543210">
+            </div>
+            <div>
+                <label for="email">Email ID : </label>
+                <input type="email" id="email" name="email" placeholder="abc@gmail.com">
+            </div>
+            <div>
+                <label for="address">Address : </label>
+                <textarea id="address" name="address" rows="4" cols="40" placeholder="Full address with city and state"></textarea>
+            </div>
+            <div>
+                <label for="pincode">Pincode : </label>
+                <input type="text" id="pincode" name="pincode" maxlength="6">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="sub-title">Educational Details :</legend>
+            <div>
+                <label for="qualification">Qualification : </label>
+                <select id="qualification" name="qualification">
+                    <option selected disabled>Select Education</option>
+                    <option value="10">10th Passed</option>
+                    <option value="12">12th Passed</option>
+                    <option value="graduation">Graduation</option>
+                    <option value="postGraduation">Post Graduation</option>
+                </select>
+            </div>
+            <div>
+                <span>Field Of Study : </span>
+                <label><input type="radio" name="fieldofstudy" value="arts"> Arts</label>
+                <label><input type="radio" name="fieldofstudy" value="commerce"> Commerce</label>
+                <label><input type="radio" name="fieldofstudy" value="science"> Science</label>
+            </div>
+            <div>
+                <label for="university">University / Institute Name : </label>
+                <input type="text" id="university" name="university" placeholder="e.g. Gujarat University">
+            </div>
+            <div>
+                <label for="cgpa">CGPA / Percentage : </label>
+                <input type="text" id="cgpa" name="cgpa" placeholder="e.g. 8.5 CGPA or 75%">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="sub-title">Work Experience :</legend>
+            <div>
+                <label for="experienceyear">Work Experience (in years) : </label>
+                <input type="number" id="experienceyear" name="experienceyear" min="0" value="0">
+            </div>
+            <div>
+                <label for="previousjob">Previous Job Title : </label>
+                <input type="text" id="previousjob" name="previousjob" placeholder="e.g. Junior Developer">
+            </div>
+            <div>
+                <label for="company">Previous Company : </label>
+                <input type="text" id="company" name="company" placeholder="Company name">
+            </div>
+            <div>
+                <label for="previoussalary">Previous Salary : </label>
+                <input type="number" id="previoussalary" name="previoussalary" min="0" placeholder="10000">
+            </div>
+            <div>
+                <label for="duration">Duration (in months): </label>
+                <input type="number" id="duration" name="duration" min="0" max="120">
+            </div>
+            <div>
+                <span>Skills : </span>
+                <label><input type="checkbox" name="skill" value="communication"> Communication</label>
+                <label><input type="checkbox" name="skill" value="teamwork"> Teamwork</label>
+                <label><input type="checkbox" name="skill" value="leadership"> Leadership</label>
+                <label><input type="checkbox" name="skill" value="problemsolving"> Problem Solving</label>
+                <label><input type="checkbox" name="skill" value="excel"> MS Excel</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="sub-title">Job Related Details :</legend>
+            <div>
+                <label for="job-position">Position Applying For : </label>
+                <select id="job-position" name="jobposition">
+                    <option selected disabled>Select Position</option>
+                    <option value="projectmanager">Project Manager</option>
+                    <option value="businessanalyst">Business Analyst</option>
+                    <option value="developer">Software Developer</option>
+                    <option value="marketingmanager">Marketing Manager</option>
+                </select>
+            </div>
+            <div>
+                <label for="job-location">Preferred Location : </label>
+                <select id="job-location" name="joblocation">
+                    <option selected disabled>Select Location</option>
+                    <option value="ahmedabad">Ahmedabad</option>
+                    <option value="pune">Pune</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                </select>
+            </div>
+            <div>
+                <label for="start-date">Available Start Date : </label>
+                <input type="date" id="start-date" name="startdate" min="2025-09-26">
+            </div>
+            <div>
+                <label for="job-expected-salary">Expected Salary : </label>
+                <input type="number" id="job-expected-salary" name="jobexpectedsalary" min="0" placeholder="10000">
+            </div>
+            <div>
+                <label for="refname">Reference Name : </label>
+                <input type="text" id="refname" name="refname" placeholder="Person who referred you">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="sub-title">Upload Documents :</legend>
+            <div>
+                <label for="resume">Upload Resume (PDF only): </label>
+                <input type="file" id="resume" name="resume" accept=".pdf">
+            </div>
+            <div>
+                <label for="photo">Upload Passport Size Photo : </label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </div>
+        </fieldset>
+
+        <div style="margin-top: 20px;">
+            <input type="submit" value="Submit" class="success-button">
+            <input type="reset" value="Reset" class="danger-button">
+            <a href="./index.html" class="secondary-button">Home</a>
+        </div>
+
+    </form>
+</body>
+
+</html>

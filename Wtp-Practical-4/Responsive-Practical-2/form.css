@@ -1,0 +1,190 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+form {
+    width: 80%;
+    max-width: 800px;
+    margin: 25px auto;
+    background: #fff;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 2px 2px 8px lightgray;
+}
+
+h2.title {
+    text-align: center;
+    color: darkblue;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+
+fieldset {
+    border: 1px solid #999;
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #fafafa;
+}
+
+legend {
+    font-weight: bold;
+    color: darkgreen;
+    padding: 0 5px;
+}
+
+
+label {
+    display: inline-block;
+    width: 180px;
+    font-size: 15px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 60%;
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+div {
+    margin-bottom: 10px;
+}
+
+
+.success-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.danger-button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.secondary-button {
+    background-color: #008CBA;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.success-button:hover {
+    background-color: #45a049;
+}
+.danger-button:hover {
+    background-color: #d7352e;
+}
+.secondary-button:hover {
+    background-color: #0079a3;
+}
+
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #4CAF50;
+    outline: none;
+    background-color: #fff9d6;
+}
+
+
+@media (max-width: 900px) {
+    form {
+        width: 90%;
+        padding: 15px;
+    }
+    label {
+        width: 150px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    input[type="file"],
+    select,
+    textarea {
+        width: 65%;
+    }
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 95%;
+        padding: 12px;
+    }
+    label {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    input[type="file"],
+    select,
+    textarea {
+        width: 100%;
+    }
+    fieldset {
+        padding: 10px;
+    }
+    .success-button,
+    .danger-button,
+    .secondary-button {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    h2.title {
+        font-size: 20px;
+    }
+    legend {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 400px) {
+    form {
+        width: 98%;
+    }
+    input,
+    select,
+    textarea {
+        font-size: 13px;
+    }
+}
