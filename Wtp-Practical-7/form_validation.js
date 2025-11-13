@@ -1,8 +1,30 @@
+function isValidInputChar(e) {
+    const char = String.fromCharCode(e.which);
+    if (!/[A-Za-z]/.test(char)) {
+        e.preventDefault();
+    }
+}
+window.onload = function () {
+    //date validation
+    let curretnDate = new Date().toISOString().split("T")[0];
+    document.getElementById("dob").max = curretnDate;
+    document.getElementById("start-date").min = curretnDate;
 
-window.onload = function() {
     const form = document.getElementById("applicationForm");
 
-    form.onsubmit = function(e) {
+    //live validation
+    let fname = document.getElementById("fname");
+    let lname = document.getElementById("lname");
+    let mobile = document.getElementById("mobile");
+    let qualification = document.getElementById("qualification");
+    let jobPosition = document.getElementById("job-position");
+
+    fname.addEventListener("keypress",isValidInputChar);
+    lname.addEventListener("keypress",isValidInputChar);
+    qualification.addEventListener("keypress",isValidInputChar);
+    jobPosition.addEventListener("keypress",isValidInputChar);
+
+    form.onsubmit = function (e) {
         var fname = document.getElementById("fname").value.trim();
         var lname = document.getElementById("lname").value.trim();
         var email = document.getElementById("email").value.trim();
